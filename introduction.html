@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1 class="title">Data Centers: Should you be worried?</h1>
+        </div>
+    </header>
+    <nav>
+        <div><a href="index.html">Home</a></div>
+        <div><a href="introduction.html">What is a data center?</a></div>
+        <div><a href="environment.html">Environment</a></div> 
+        <div><a href="ai_impact.html">AI Impact</a></div>
+        <div><a href="legislation.html">Legislation</a></div> 
+        <div><a href="sources.html">Sources</a></div> 
+    </nav>
+    
+    <main>
+        <section>
+            <h1>What is a data center?</h1>
+            <div class="flexbox">
+                
+                <div class="fade-in">
+                    <p class="paragraph">
+                        According to The Energy Independence and Security Act of 2007,
+                        a data center is defined as such:
+                    </p>
+                    <p class="quoteblock">
+                        The term "data center" means any facility that 
+                        primarily contains electronic equipment used to process, 
+                        store, and transmit digital information, which may be— <br>
+                        (A) a free-standing structure; or 
+                        <br>(B) a facility within a larger structure, 
+                        that uses environmental control equipment to maintain the 
+                        proper conditions for the operation of electronic equipment. 
+                    </p>
+                    <p class="paragraph">
+                        In other words, a data center is a physical building that contains electronic
+                        devices, such as computers and hard drives, to store digital information for 
+                        applications and platforms that are used far away, such as cloud services,
+                        network traffic, and most importantly, artificial intelligence.
+                        Because of the importance of these applications, data centers have to
+                        run 24 hours a day, which, as a result, requires a large amount of energy.
+                    </p>
+                </div>
+                <img class="p-image" src="images/data center.jpg">
+            </div>
+            <div class="flexbox">
+                <div>
+                    <img class="p-image" src="images/hyperscale_center.jpg">
+                    <p class="caption">A 7.2 million sq ft hyperscale data center built in Tahoe Reno, Nevada.</p>
+                    <img class="p-image" src="images/edge_center.jpeg">
+                    <p class="caption">An edge data center built by American Tower.</p>
+                </div>
+                <div>
+                    <p class="paragraph fade-in">
+                        There are four main types of data centers:<br><br>
+                        <b>Enterprise</b> data centers are private data centers owned and maintained by an organization. These data centers usually have a small scale since they only serve to support the organization's own services. They are usually built by medium to large organizations to increase the speed of accessing data.
+                        <br><br><b>Colocation</b> data centers are owned by companies who lease out space in the center to other organizations—typically ones that do not need the amount of data storage an enterprise data center provides.
+                        <br><br><b>Edge</b> data centers are built by businesses next to their consumers. This allows consumers to gain instant speeds of data processing. These centers are especially useful in autonomous cars, as it allows them to perform near-instantaneous reactions for passenger safety.
+                        <br><br><b>Hyperscale</b> data centers are the largest data centers you can find. They have massive scalability and usually house at least five thousand servers or much more. These are owned by the largest tech companies and cloud providers, such as Amazon Web Services, Google Cloud, Meta, etc. The production of hyperscale data centers is rapidly increasing along the rise of AI.
+
+                    </p>
+                </div>
+            </div>
+        </section>
+        <div class="button-div">
+            <button id="intro-environment">NEXT→</button>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

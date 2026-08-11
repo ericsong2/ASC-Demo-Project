@@ -1,0 +1,151 @@
+
+.playfair-display-bodyFont {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: #D4DE95;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin: 0px;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+div {
+    color: #3D4127;
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgba(245, 242, 232,1);
+    font-family: bodyFont;
+    font-weight: 525;
+}
+
+a{
+    color: #3D4127;
+    text-decoration: none;  
+    
+    font-size: 18px;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(22, 63, 49);
+    margin: 0px;
+    padding: 25px;
+    background-color: #f5ddab;
+}
+
+img {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: block;
+    align-self: center;
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    width: 600px;
+    height: auto;
+}
+
+.images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.flexbox {
+    display: flex;
+}
+
+.p-image {
+    margin: 50px;
+    border-radius: 10px;
+    border: white;
+    width: 500px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.paragraph {
+    margin-left: 100px;
+    margin-right: 50px;
+    margin-top: 75px;
+    font-size: 20px;
+    padding-bottom: 25px;
+}
+
+.quoteblock {
+    margin-left: 150px;
+    margin-right: 100px;
+    font-size: 16px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    padding: 10px
+}
+
+.caption {
+    font-size: 13px;
+    text-align: center;
+    margin:0;
+    margin-bottom: 5px;
+    padding: 0;
+}
+
+#sources {
+    color: blue;
+    text-decoration: underline;
+}
+
+.intro {
+    color:rgb(138, 16, 16);
+    background-color: rgba(245, 242, 232,1);
+}
+
+.title {
+    background-color: rgb(22, 63, 49);
+    color: #f5ddab;
+}
+
+button {
+    width: 150px;
+    height: 75px;
+    margin: 50px;
+    border-radius: 30px;
+    background-color: #6f3625;
+    font-size: 30px;
+    border-width: 0;
+    color:rgba(245, 242, 232,1);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.button-div {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.fade-in {
+    opacity: 0;
+    transition: opacity 250ms ease-in;
+}
+
+.fade-in.appear {
+    opacity: 1;
+}
