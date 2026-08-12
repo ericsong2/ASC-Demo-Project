@@ -65,17 +65,17 @@ if (aiButton) {
     });
 }
 const appearOptions = {
-    threshold: 0.1
+    threshold: 1
 };
 // Text fade-in effect while scrolling page
 let fadeInElements = document.querySelectorAll('.fade-in');
-const appearOnScroll = new IntersectionObserver(function(entries) {
+const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
     entries.forEach(entry => {
         if (!entry.isIntersecting) {
             return
         } else {
             entry.target.classList.add('appear');
-            appearOnScroll.unobserve(entry.target);
+            appearOneScroll.unobserve(entry.target);
         }
     });
 }, appearOptions);
